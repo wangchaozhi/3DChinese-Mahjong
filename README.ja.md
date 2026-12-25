@@ -11,7 +11,7 @@
 [![Stars](https://img.shields.io/github/stars/wangchaozhi/3DChinese-Mahjong?style=flat&color=f59e0b)](https://github.com/wangchaozhi/3DChinese-Mahjong/stargazers)
 [![Godot CI](https://github.com/wangchaozhi/3DChinese-Mahjong/actions/workflows/godot-ci.yml/badge.svg)](https://github.com/wangchaozhi/3DChinese-Mahjong/actions/workflows/godot-ci.yml)
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[简体中文](README.md) | [English](README.en.md) | **日本語**
 
 [最新版をダウンロード](https://github.com/wangchaozhi/3DChinese-Mahjong/releases/latest)
 
